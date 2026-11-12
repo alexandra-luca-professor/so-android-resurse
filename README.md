@@ -30,6 +30,11 @@ Resurse pentru laboratoarele de Sisteme de Operare — Android (Java, XML, Git, 
 - [Laborator 5 — Reguli și prima partidă (PDF)](laboratoare/lab05/Lab05_Reguli_si_prima_partida.pdf) · [descarcă PPTX](https://github.com/alexandra-luca-professor/so-android-resurse/raw/main/laboratoare/lab05/Lab05_Reguli_si_prima_partida.pptx)
 - [Laborator 5 — ce adăugați în cod](laboratoare/lab05/starter/README.md)
 
+## Laborator 6
+
+- [Laborator 6 — Record și setări persistente (PDF)](laboratoare/lab06/Lab06_Record_si_setari_persistente.pdf) · [descarcă PPTX](https://github.com/alexandra-luca-professor/so-android-resurse/raw/main/laboratoare/lab06/Lab06_Record_si_setari_persistente.pptx)
+- [Laborator 6 — ce adăugați în cod](laboratoare/lab06/starter/README.md)
+
 ## Proiect
 
 - [Proiectul individual: jocuri și cerințe (PDF)](proiect/Proiect_jocuri_si_cerinte.pdf)

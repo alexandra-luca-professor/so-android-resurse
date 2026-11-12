@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Textele noi pentru Laboratorul 6. Puneti fisierul in res/values, langa strings.xml. -->
+<resources>
+    <!-- %1$d este locul in care se pune numarul. -->
+    <string name="best_score">Record: %1$d</string>
+    <string name="new_best_score">Record nou: %1$d</string>
+
+    <!-- Apare in meniu pana la prima runda terminata. -->
+    <string name="no_best_score">Fără record încă</string>
+</resources>
