@@ -257,6 +257,7 @@ Apăsați Start joc. Butonul **Lent** este cel plin (viteza implicită). Jucați
 
 ```
 VITEZA: interval=300 ms
+...
 START
 TICK 1, interval=300 ms
 ...
@@ -337,16 +338,16 @@ Faceți câte un commit după fiecare etapă. Fiecare commit trebuie să conțin
 
 | Etapa | Mesajul commit-ului |
 |---|---|
-| `GamePrefs`, textele și layout-urile (pașii 1, 2) | `Lab 6: GamePrefs si layout` |
-| Recordul în joc, în dialog și în meniu (pașii 3, 5, 7, 8) | `Lab 6: record` |
-| Viteza salvată și aplicată (pașii 4, 6) | `Lab 6: setare viteza` |
+| Fișierele noi, tag-ul și layout-urile (pașii 1, 2) | `Lab 6: GamePrefs si layout` |
+| Recordul și viteza în ecranul jocului (pașii 3–7) | `Lab 6: record si viteza in joc` |
+| Recordul în meniu și README-ul (pasul 8) | `Lab 6: record in meniu` |
 
 După fiecare etapă:
 
 ```
 git status
 git add .
-git commit -m "Lab 6: record"
+git commit -m "Lab 6: record si viteza in joc"
 git push
 ```
 
