@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Textele noi pentru Laboratorul 7. Puneti fisierul in res/values, langa strings.xml. -->
+<resources>
+    <!-- Butonul din meniu si ecranul de istoric. -->
+    <string name="open_history">Istoric</string>
+    <string name="history_title">Istoricul partidelor</string>
+    <string name="history_loading">Se încarcă istoricul…</string>
+    <string name="history_empty">Nu ai partide terminate.</string>
+    <string name="history_error">Istoricul nu a putut fi citit.</string>
+    <string name="history_retry">Reîncearcă</string>
+
+    <!-- Un rand din lista. %1$d este scorul, %2$s este textul de mai jos. -->
+    <string name="history_result">Scor: %1$d · %2$s</string>
+    <string name="outcome_lost">Ai pierdut</string>
+    <string name="outcome_won">Ai câștigat</string>
+
+    <!-- Starea salvarii, in dialogul de final. -->
+    <string name="save_pending">Se salvează în istoric…</string>
+    <string name="save_done">Salvat în istoric</string>
+    <string name="save_failed">Nu s-a salvat în istoric.</string>
+    <string name="save_retry">Reîncearcă salvarea</string>
+</resources>

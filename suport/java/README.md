@@ -1,5 +1,7 @@
 # Suport: programare orientată pe obiecte în Java
 
+**Recapitulare:** [Java, de la cod simplu la OOP](recapitulare/README.md): prezentarea, explicații pentru fiecare slide și exerciții.
+
 **Cartea completă (toate lecțiile într-un singur PDF):** [Programare_Java_carte_completa.pdf](Programare_Java_carte_completa.pdf)
 
 Sau pe lecții:

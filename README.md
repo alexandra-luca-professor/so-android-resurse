@@ -35,6 +35,12 @@ Resurse pentru laboratoarele de Sisteme de Operare — Android (Java, XML, Git, 
 - [Laborator 6 — Record și setări persistente (PDF)](laboratoare/lab06/Lab06_Record_si_setari_persistente.pdf) · [descarcă PPTX](https://github.com/alexandra-luca-professor/so-android-resurse/raw/main/laboratoare/lab06/Lab06_Record_si_setari_persistente.pptx)
 - [Laborator 6 — ce adăugați în cod](laboratoare/lab06/starter/README.md)
 
+## Laborator 7
+
+- [Laborator 7 — Istoricul partidelor (PDF)](laboratoare/lab07/Lab07_Istoricul_partidelor.pdf) · [descarcă PPTX](https://github.com/alexandra-luca-professor/so-android-resurse/raw/main/laboratoare/lab07/Lab07_Istoricul_partidelor.pptx)
+- [Laborator 7 — ce adăugați în cod](laboratoare/lab07/starter/README.md)
+- [Recapitulare SQL](laboratoare/lab07/Recapitulare_SQL.md)
+
 ## Proiect
 
 - [Proiectul individual: jocuri și cerințe (PDF)](proiect/Proiect_jocuri_si_cerinte.pdf)
@@ -42,4 +48,5 @@ Resurse pentru laboratoarele de Sisteme de Operare — Android (Java, XML, Git, 
 ## Suport
 
 - [Git și GitHub (PDF)](suport/git-si-github/Git_si_GitHub.pdf) · [descarcă PPTX](https://github.com/alexandra-luca-professor/so-android-resurse/raw/main/suport/git-si-github/Git_si_GitHub.pptx)
+- [Recapitulare Java: de la cod simplu la OOP (PDF)](suport/java/recapitulare/Recapitulare_Java_OOP.pdf) · [descarcă PPTX](https://github.com/alexandra-luca-professor/so-android-resurse/raw/main/suport/java/recapitulare/Recapitulare_Java_OOP.pptx) · [explicații și exerciții](suport/java/recapitulare/README.md)
 - [Programare orientată pe obiecte în Java (13 lecții PDF)](suport/java/README.md)
