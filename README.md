@@ -41,6 +41,11 @@ Resurse pentru laboratoarele de Sisteme de Operare — Android (Java, XML, Git, 
 - [Laborator 7 — ce adăugați în cod](laboratoare/lab07/starter/README.md)
 - [Recapitulare SQL](laboratoare/lab07/Recapitulare_SQL.md)
 
+## Laborator 8
+
+- [Laborator 8 — Organizarea aplicației (PDF)](laboratoare/lab08/Lab08_Organizarea_aplicatiei.pdf) · [descarcă PPTX](https://github.com/alexandra-luca-professor/so-android-resurse/raw/main/laboratoare/lab08/Lab08_Organizarea_aplicatiei.pptx)
+- [Laborator 8 — ce modificați în cod și cum verificați în Logcat](laboratoare/lab08/starter/README.md)
+
 ## Proiect
 
 - [Proiectul individual: jocuri și cerințe (PDF)](proiect/Proiect_jocuri_si_cerinte.pdf)
