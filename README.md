@@ -46,6 +46,11 @@ Resurse pentru laboratoarele de Sisteme de Operare — Android (Java, XML, Git, 
 - [Laborator 8 — Organizarea aplicației (PDF)](laboratoare/lab08/Lab08_Organizarea_aplicatiei.pdf) · [descarcă PPTX](https://github.com/alexandra-luca-professor/so-android-resurse/raw/main/laboratoare/lab08/Lab08_Organizarea_aplicatiei.pptx)
 - [Laborator 8 — ce modificați în cod și cum verificați în Logcat](laboratoare/lab08/starter/README.md)
 
+## Laborator 9
+
+- [Laborator 9 — Teste și debugging (PDF)](laboratoare/lab09/Lab09_Teste_si_debugging.pdf) · [descarcă PPTX](https://github.com/alexandra-luca-professor/so-android-resurse/raw/main/laboratoare/lab09/Lab09_Teste_si_debugging.pptx)
+- [Laborator 9 — teste JUnit, debugger și Espresso, pas cu pas](laboratoare/lab09/starter/README.md)
+
 ## Proiect
 
 - [Proiectul individual: jocuri și cerințe (PDF)](proiect/Proiect_jocuri_si_cerinte.pdf)
