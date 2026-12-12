@@ -51,6 +51,11 @@ Resurse pentru laboratoarele de Sisteme de Operare — Android (Java, XML, Git, 
 - [Laborator 9 — Teste și debugging (PDF)](laboratoare/lab09/Lab09_Teste_si_debugging.pdf) · [descarcă PPTX](https://github.com/alexandra-luca-professor/so-android-resurse/raw/main/laboratoare/lab09/Lab09_Teste_si_debugging.pptx)
 - [Laborator 9 — teste JUnit, debugger și Espresso, pas cu pas](laboratoare/lab09/starter/README.md)
 
+## Laborator 10
+
+- [Laborator 10 — Performanță și consum (PDF)](laboratoare/lab10/Lab10_Performanta_si_consum.pdf) · [descarcă PPTX](https://github.com/alexandra-luca-professor/so-android-resurse/raw/main/laboratoare/lab10/Lab10_Performanta_si_consum.pptx)
+- [Laborator 10 — Logcat, Profiler și ADB, pas cu pas](laboratoare/lab10/starter/README.md)
+
 ## Proiect
 
 - [Proiectul individual: jocuri și cerințe (PDF)](proiect/Proiect_jocuri_si_cerinte.pdf)
