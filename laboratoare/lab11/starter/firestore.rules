@@ -1,0 +1,39 @@
+rules_version = '2';
+
+// Laboratorul 11: regulile de acces pentru clasament.
+// Se copiaza in Firebase Console -> Firestore Database -> Rules -> Publish.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /snake_scores/{uid} {
+
+      // Cererea vine de la jucatorul caruia ii apartine documentul.
+      function owner() {
+        return request.auth != null && request.auth.uid == uid;
+      }
+
+      // Documentul are doar campurile score si updatedAt, cu tipuri corecte.
+      // Tabla are 10 x 10 celule, deci scorul nu poate trece de 100.
+      function validScore() {
+        return request.resource.data.keys().hasOnly(['score', 'updatedAt'])
+            && request.resource.data.score is int
+            && request.resource.data.score >= 0
+            && request.resource.data.score <= 100
+            && request.resource.data.updatedAt == request.time;
+      }
+
+      // Orice jucator autentificat poate citi clasamentul.
+      allow read: if request.auth != null;
+
+      // Fiecare isi creeaza doar propriul document.
+      allow create: if owner() && validScore();
+
+      // Recordul poate doar sa creasca.
+      allow update: if owner() && validScore()
+          && request.resource.data.score > resource.data.score;
+
+      // Nimeni nu sterge din aplicatie.
+      allow delete: if false;
+    }
+  }
+}

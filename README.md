@@ -56,6 +56,12 @@ Resurse pentru laboratoarele de Sisteme de Operare — Android (Java, XML, Git, 
 - [Laborator 10 — Performanță și consum (PDF)](laboratoare/lab10/Lab10_Performanta_si_consum.pdf) · [descarcă PPTX](https://github.com/alexandra-luca-professor/so-android-resurse/raw/main/laboratoare/lab10/Lab10_Performanta_si_consum.pptx)
 - [Laborator 10 — Logcat, Profiler și ADB, pas cu pas](laboratoare/lab10/starter/README.md)
 
+## Laborator 11
+
+- [Laborator 11 — Firebase și clasamentul online (PDF)](laboratoare/lab11/Lab11_Firebase_si_clasamentul_online.pdf) · [descarcă PPTX](https://github.com/alexandra-luca-professor/so-android-resurse/raw/main/laboratoare/lab11/Lab11_Firebase_si_clasamentul_online.pptx)
+- [Laborator 11 — configurarea Firebase, pas cu pas (PDF)](laboratoare/lab11/Lab11_Configurare_Firebase.pdf)
+- [Laborator 11 — codul pentru recordul online și clasament, pas cu pas](laboratoare/lab11/starter/README.md)
+
 ## Proiect
 
 - [Proiectul individual: jocuri și cerințe (PDF)](proiect/Proiect_jocuri_si_cerinte.pdf)

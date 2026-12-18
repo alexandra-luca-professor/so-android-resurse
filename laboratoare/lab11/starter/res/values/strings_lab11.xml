@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="open_leaderboard">Clasament online</string>
+    <string name="leaderboard_title">Clasament online</string>
+    <string name="leaderboard_loading">Se încarcă clasamentul…</string>
+    <string name="leaderboard_empty">Nu există încă rezultate.</string>
+    <string name="leaderboard_error">Clasamentul nu a putut fi citit. Verifică internetul.</string>
+    <string name="leaderboard_reload">Reîncarcă</string>
+
+    <string name="leaderboard_row">%1$d. Scor: %2$d</string>
+    <string name="leaderboard_you">Tu</string>
+    <string name="leaderboard_player">Jucător %1$s</string>
+
+    <string name="online_pending">Se trimite online…</string>
+    <string name="online_done">Confirmat online</string>
+    <string name="online_failed">Netrimis online.</string>
+    <string name="online_retry">Reîncearcă trimiterea</string>
+</resources>
